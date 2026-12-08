@@ -1,5 +1,14 @@
 # House Rules
 
+> **4th place, Fireworks AI hackathon.** Built by Gitika Rath and Aldridge Fonseca.
+>
+> **In one line:** rules first, a small fine-tuned open model second, a large model only for the gray zone.
+> On a held-out test of 3,340 messages it scores 95.3 macro-F1, against 71.5 for GPT-6.1 Sol and 69.0 for
+> Claude Opus 5.5, at 32x and 108x lower cost per message.
+>
+> **Tech stack:** Python, Fireworks AI (LoRA fine-tuning and inference), NVIDIA Nemotron Nano 3 and Ultra,
+> Pytest, Jupyter.
+
 **Your safety policy, enforced.** A content-moderation pipeline built on open
 NVIDIA models served by Fireworks. It decides `safe` / `unsafe` under an
 explicit, configurable policy — with an auditable route trail, measured
